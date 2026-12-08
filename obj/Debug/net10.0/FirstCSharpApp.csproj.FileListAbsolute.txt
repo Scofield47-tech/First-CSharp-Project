@@ -1,0 +1,14 @@
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\bin\Debug\net10.0\FirstCSharpApp.exe
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\bin\Debug\net10.0\FirstCSharpApp.deps.json
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\bin\Debug\net10.0\FirstCSharpApp.runtimeconfig.json
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\bin\Debug\net10.0\FirstCSharpApp.dll
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\bin\Debug\net10.0\FirstCSharpApp.pdb
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.AssemblyInfoInputs.cache
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.AssemblyInfo.cs
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.csproj.CoreCompileInputs.cache
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.dll
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\refint\FirstCSharpApp.dll
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.pdb
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\FirstCSharpApp.genruntimeconfig.cache
+C:\Users\Ebere Ulelu\projects\FirstCSharpApp\obj\Debug\net10.0\ref\FirstCSharpApp.dll
